@@ -10,4 +10,6 @@ import { Config } from "@remotion/cli/config";
 Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
+// Usa la placa de video: necesario para las escenas 3D (Three.js).
+Config.setChromiumOpenGlRenderer("angle");
 Config.setDefaultPremountInSeconds(2);
